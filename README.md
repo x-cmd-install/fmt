@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,999 · **Forks**: 3,119 · **Open issues**: 3,047 · **Contributors**: 614
+- **Stars**: 26,019 · **Forks**: 3,121 · **Open issues**: 3,047 · **Contributors**: 614
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 1393 · **Open PRs**: 10 · **Closed issues**: 3043 · **Open issues**: 4 · **Commits**: 8121
+- **Releases**: 59 · **Merged PRs**: 1393 · **Open PRs**: 13 · **Closed issues**: 3043 · **Open issues**: 4 · **Commits**: 8121
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 11 | 10 | 10 | 2 | 62 |
-| last60d | 2026-10-02 | 1 | 33 | 10 | 19 | 2 | 94 |
-| 90d | 2026-09-02 | 1 | 58 | 10 | 31 | 2 | 132 |
-| last180d | 2026-06-04 | 2 | 98 | 10 | 74 | 2 | 222 |
-| 360d | 2025-12-06 | 2 | 156 | 10 | 140 | 3 | 396 |
-| last720d | 2024-12-11 | 10 | 259 | 10 | 346 | 4 | 785 |
+| 30d | 2026-11-02 | 1 | 10 | 13 | 10 | 2 | 62 |
+| last60d | 2026-10-03 | 1 | 32 | 13 | 19 | 2 | 94 |
+| 90d | 2026-09-03 | 1 | 55 | 13 | 29 | 2 | 132 |
+| last180d | 2026-06-05 | 2 | 98 | 13 | 72 | 2 | 222 |
+| 360d | 2025-12-07 | 2 | 156 | 13 | 140 | 3 | 396 |
+| last720d | 2024-12-12 | 10 | 259 | 13 | 344 | 4 | 783 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for fmt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:38:17Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:39:15Z._
