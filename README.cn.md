@@ -14,13 +14,13 @@ x install fmt
 
 ## 代码洞察
 
-合计: **52,919** 行代码（覆盖前 5 种语言、共 **94** 个文件）。
+合计: **52,977** 行代码（覆盖前 5 种语言、共 **94** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| CHeader | 28,479 | 10,443 | 5,460 | 26 |
-| Cpp | 21,306 | 3,346 | 3,338 | 48 |
-| Python | 1,602 | 98 | 253 | 7 |
+| CHeader | 28,494 | 10,443 | 5,463 | 26 |
+| Cpp | 21,344 | 3,347 | 3,343 | 48 |
+| Python | 1,607 | 99 | 253 | 7 |
 | CMake | 1,184 | 172 | 154 | 12 |
 | Css | 103 | 1 | 13 | 1 |
 
@@ -31,7 +31,7 @@ x install fmt
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (2/10) — Found 7/29 approved changesets -- score normalized to 2
+- **Code-Review** (3/10) — Found 11/28 approved changesets -- score normalized to 3
 - **Branch-Protection** (1/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
@@ -43,27 +43,27 @@ x install fmt
 ## 发布
 
 - **最新版本**: `12.2.1` (2026-11-07)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 26,092 · **Fork**: 3,124 · **开放 issue**: 3,046 · **贡献者**: 617
+- **Star**: 26,093 · **Fork**: 3,125 · **开放 issue**: 3,048 · **贡献者**: 617
 
 ## 累计统计
 
-- **发布数**: 59 · **已合并 PR**: 1400 · **开放 PR**: 13 · **已关闭 issue**: 3044 · **开放 issue**: 2 · **提交数**: 8142
+- **发布数**: 59 · **已合并 PR**: 1405 · **开放 PR**: 7 · **已关闭 issue**: 3046 · **开放 issue**: 2 · **提交数**: 8150
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 13 | 13 | 12 | 0 | 53 |
-| last60d | 2026-10-11 | 1 | 31 | 13 | 18 | 0 | 108 |
-| 90d | 2026-09-11 | 1 | 50 | 13 | 26 | 0 | 137 |
-| last180d | 2026-06-13 | 2 | 102 | 13 | 70 | 0 | 237 |
-| 360d | 2025-12-15 | 2 | 159 | 13 | 139 | 1 | 414 |
-| last720d | 2024-12-20 | 10 | 263 | 13 | 343 | 2 | 802 |
+| 30d | 2026-11-11 | 0 | 17 | 7 | 14 | 0 | 61 |
+| last60d | 2026-10-12 | 1 | 36 | 7 | 20 | 0 | 116 |
+| 90d | 2026-09-12 | 1 | 55 | 7 | 27 | 0 | 145 |
+| last180d | 2026-06-14 | 2 | 107 | 7 | 71 | 0 | 245 |
+| 360d | 2025-12-16 | 2 | 163 | 7 | 141 | 1 | 422 |
+| last720d | 2024-12-21 | 10 | 268 | 7 | 345 | 2 | 810 |
 
 ## Release 资产
 
@@ -71,6 +71,25 @@ x install fmt
 |------|-----:|----------|
 | [fmt-12.2.1.intoto.jsonl](https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.intoto.jsonl) | 19.7 KiB | `other` |
 | [fmt-12.2.1.zip](https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.zip) | 1.4 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/fmt) 上共有 **307** 个发行版报告此项目。**55** 个 ✅ 已是最新上游版本，**124** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `10.1.1` | 🪦 legacy |
+| Debian 14 | `11.1.1` | 🪦 legacy |
+| Debian 13 | `10.1.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `10.1.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `9.1.0` | ⚠️ outdated |
+| Arch | `12.2.0` | ⚠️ outdated |
+| Homebrew | `12.2.1` | ✅ latest |
+| Fedora rawhide | `12.1.0` | ⚠️ outdated |
+| Nix unstable | `10.2.1` | 🪦 legacy |
+| Void | `12.2.1` | ✅ latest |
+| Alpine edge | `12.2.1` | ✅ latest |
+| openSUSE Tumbleweed | `10.2.1` | 🪦 legacy |
 
 ## 改进这些数据
 
@@ -81,4 +100,4 @@ fmt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T16:54:17Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T16:09:38Z._
