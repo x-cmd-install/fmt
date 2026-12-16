@@ -14,12 +14,12 @@ x install fmt
 
 ## Code insight
 
-Total: **53,022** lines of code across **94** files in the top 5 languages.
+Total: **53,046** lines of code across **94** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CHeader | 28,531 | 10,457 | 5,466 | 26 |
-| Cpp | 21,348 | 3,349 | 3,341 | 48 |
+| CHeader | 28,528 | 10,457 | 5,465 | 26 |
+| Cpp | 21,375 | 3,349 | 3,347 | 48 |
 | Python | 1,611 | 100 | 253 | 7 |
 | CMake | 1,184 | 172 | 154 | 12 |
 | Css | 103 | 1 | 13 | 1 |
@@ -30,7 +30,7 @@ Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 9/29 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 10/29 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Branch-Protection** (1/10) — branch protection is not maximal on development and all release branches
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `12.2.1` (2026-11-07)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 26,021 · **Forks**: 3,129 · **Open issues**: 3,050 · **Contributors**: 616
+- **Stars**: 26,022 · **Forks**: 3,130 · **Open issues**: 3,050 · **Contributors**: 616
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 1406 · **Open PRs**: 7 · **Closed issues**: 3047 · **Open issues**: 3 · **Commits**: 8158
+- **Releases**: 59 · **Merged PRs**: 1407 · **Open PRs**: 7 · **Closed issues**: 3047 · **Open issues**: 3 · **Commits**: 8159
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 18 | 7 | 14 | 1 | 55 |
-| last60d | 2026-10-16 | 1 | 36 | 7 | 20 | 1 | 114 |
-| 90d | 2026-09-16 | 1 | 54 | 7 | 27 | 1 | 144 |
-| last180d | 2026-06-18 | 1 | 105 | 7 | 63 | 1 | 248 |
-| 360d | 2025-12-20 | 2 | 164 | 7 | 141 | 2 | 430 |
-| last720d | 2024-12-25 | 10 | 269 | 7 | 344 | 3 | 813 |
+| 30d | 2026-11-16 | 0 | 19 | 7 | 14 | 1 | 56 |
+| last60d | 2026-10-17 | 1 | 35 | 7 | 20 | 1 | 115 |
+| 90d | 2026-09-17 | 1 | 55 | 7 | 26 | 1 | 145 |
+| last180d | 2026-06-19 | 1 | 106 | 7 | 62 | 1 | 249 |
+| 360d | 2025-12-21 | 2 | 165 | 7 | 141 | 2 | 431 |
+| last720d | 2024-12-26 | 9 | 269 | 7 | 340 | 3 | 802 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for fmt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:04:08Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:06:09Z._
