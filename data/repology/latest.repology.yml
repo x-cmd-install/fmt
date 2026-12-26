@@ -1,37 +1,30 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: fmt
+- repo: raspbian_testing
+  subrepo: main
+  srcname: fmtlib
+  binnames:
+    - libfmt-dev
+    - libfmt-doc
+    - libfmt12
+  visiblename: fmtlib
+  version: 12.2.1
+  origversion: 12.2.1+ds1-1
+  status: newest
+  maintainers:
+    - zhsj@debian.org
+  categories:
+    - misc
+- repo: aosc
+  srcname: runtime-common/fmt
   binname: fmt
   visiblename: fmt
-  version: 12.2.0
-  origversion: 12.2.0-1
+  version: 12.1.0
+  origversion: null
   status: outdated
-  summary: Open-source formatting library for C++
-  licenses:
-    - MIT
-- repo: aur
-  srcname: fmt10
-  binname: fmt10
-  visiblename: fmt10
-  version: 10.2.1
-  origversion: 10.2.1-1
-  status: legacy
-  summary: Open-source formatting library for C++
+  summary: A modern formatting library for C++
   maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: fmt
-  binname: fmt-docs
-  visiblename: fmt-docs
-  version: 12.2.0
-  origversion: 12.2.0-1
-  status: outdated
-  summary: Open-source formatting library for C++ (documentation)
-  licenses:
-    - MIT
+    - fallback-mnt-aosc@repology
+  categories:
+    - libs
 - repo: aur
   srcname: fmt11
   binname: fmt11
@@ -44,21 +37,52 @@
     - lcuy@aur
   licenses:
     - MIT
-- repo: openkylin_3_0
-  subrepo: huanghe/main
+- repo: apertis_v2023
+  subrepo: v2023/target
   srcname: fmtlib
   binnames:
     - libfmt-dev
     - libfmt-doc
-    - libfmt10
+    - libfmt7
   visiblename: fmtlib
-  version: 10.1.1
-  origversion: 10.1.1+ds1-ok1
+  version: 7.1.3
+  origversion: 7.1.3+ds1-5+apertis0
   status: outdated
   maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - devel
+    - zhsj@debian.org
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: fmt
+  binname: fmt
+  visiblename: fmt
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: fmt
+  binname: fmt-docs
+  visiblename: fmt-docs
+  version: 12.2.1
+  origversion: 12.2.1-1
+  status: newest
+  summary: Open-source formatting library for C++ (documentation)
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: fmt
+  binname: fmt
+  visiblename: fmt
+  version: 12.2.1
+  origversion: 12.2.1-1
+  status: newest
+  summary: Open-source formatting library for C++
+  licenses:
+    - MIT
 - repo: aur
   srcname: fmt9
   binname: fmt9
@@ -71,12 +95,6 @@
     - abouvier@aur
   licenses:
     - MIT
-- repo: conancenter
-  srcname: fmt
-  visiblename: fmt
-  version: 11.1.3
-  origversion: null
-  status: legacy
 - repo: aerynos
   srcname: fmt
   visiblename: fmt
@@ -177,18 +195,6 @@
     - dunk@denkimushi.com
   licenses:
     - MIT
-- repo: aur
-  srcname: fmt-git
-  binname: fmt-git
-  visiblename: fmt-git
-  version: 12.1.0.r109.g88c5a91
-  origversion: 12.1.0.r109.g88c5a91-1
-  status: rolling
-  summary: Open-source formatting library for C++
-  maintainers:
-    - abouvier@aur
-  licenses:
-    - MIT
 - repo: alpine_3_20
   subrepo: main
   srcname: fmt
@@ -267,77 +273,82 @@
     - fossdd@pwned.life
   licenses:
     - MIT
-- repo: alpine_3_22
-  subrepo: main
-  srcname: fmt
-  binname: fmt-dev
-  visiblename: fmt-dev
-  version: 11.2.0
-  origversion: 11.2.0-r0
-  status: outdated
-  summary: Open-source formatting library for C++ (development files)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: fmt
-  binname: fmt
-  visiblename: fmt
-  version: 11.2.0
-  origversion: 11.2.0-r1
-  status: outdated
-  summary: Open-source formatting library for C++
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: fmt
-  binname: fmt-dev
-  visiblename: fmt-dev
-  version: 11.2.0
-  origversion: 11.2.0-r1
-  status: outdated
-  summary: Open-source formatting library for C++ (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: main
-  srcname: fmt
-  binname: fmt
-  visiblename: fmt
-  version: 11.2.0
-  origversion: 11.2.0-r1
-  status: outdated
-  summary: Open-source formatting library for C++
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: main
-  srcname: fmt
-  binname: fmt-dev
-  visiblename: fmt-dev
-  version: 11.2.0
-  origversion: 11.2.0-r1
-  status: outdated
-  summary: Open-source formatting library for C++ (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - MIT
-- repo: conancenter
+- repo: nix_stable_24_05
   srcname: fmt
   visiblename: fmt
-  version: 11.1.1
+  version: 10.2.1
   origversion: null
-  status: legacy
+  status: outdated
+  summary: Small, safe and fast formatting library
+  maintainers:
+    - qqlq@nullptr.club
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: main
+  srcname: fmt
+  binname: fmt-dev
+  visiblename: fmt-dev
+  version: 11.2.0
+  origversion: 11.2.0-r0
+  status: outdated
+  summary: Open-source formatting library for C++ (development files)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: main
+  srcname: fmt
+  binname: fmt
+  visiblename: fmt
+  version: 11.2.0
+  origversion: 11.2.0-r1
+  status: outdated
+  summary: Open-source formatting library for C++
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: main
+  srcname: fmt
+  binname: fmt-dev
+  visiblename: fmt-dev
+  version: 11.2.0
+  origversion: 11.2.0-r1
+  status: outdated
+  summary: Open-source formatting library for C++ (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: fmt
+  binname: fmt
+  visiblename: fmt
+  version: 11.2.0
+  origversion: 11.2.0-r1
+  status: outdated
+  summary: Open-source formatting library for C++
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: fmt
+  binname: fmt-dev
+  visiblename: fmt-dev
+  version: 11.2.0
+  origversion: 11.2.0-r1
+  status: outdated
+  summary: Open-source formatting library for C++ (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - MIT
 - repo: alpine_3_25
   subrepo: main
   srcname: fmt
@@ -424,31 +435,6 @@
     - BSD
   categories:
     - System/Libraries
-- repo: aosc
-  srcname: runtime-common/fmt
-  binname: fmt
-  visiblename: fmt
-  version: 12.1.0
-  origversion: null
-  status: outdated
-  summary: A modern formatting library for C++
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - libs
-- repo: apertis_v2023
-  subrepo: v2023/target
-  srcname: fmtlib
-  binnames:
-    - libfmt-dev
-    - libfmt-doc
-    - libfmt7
-  visiblename: fmtlib
-  version: 7.1.3
-  origversion: 7.1.3+ds1-5+apertis0
-  status: outdated
-  maintainers:
-    - zhsj@debian.org
 - repo: apertis_v2024
   subrepo: v2024/target
   srcname: fmtlib
@@ -504,35 +490,23 @@
 - repo: arch
   subrepo: extra
   srcname: fmt
-  binname: fmt
-  visiblename: fmt
-  version: 12.2.0
-  origversion: 12.2.0-1
-  status: outdated
-  summary: Open-source formatting library for C++
+  binname: fmt-docs
+  visiblename: fmt-docs
+  version: 12.2.1
+  origversion: 12.2.1-1
+  status: newest
+  summary: Open-source formatting library for C++ (documentation)
   licenses:
     - MIT
 - repo: arch
   subrepo: extra
   srcname: fmt
-  binname: fmt-docs
-  visiblename: fmt-docs
-  version: 12.2.0
-  origversion: 12.2.0-1
-  status: outdated
-  summary: Open-source formatting library for C++ (documentation)
-  licenses:
-    - MIT
-- repo: aur
-  srcname: mingw-w64-fmt
-  binname: mingw-w64-fmt
-  visiblename: mingw-w64-fmt
+  binname: fmt
+  visiblename: fmt
   version: 12.2.1
   origversion: 12.2.1-1
   status: newest
-  summary: Open-source formatting library for C++ (mingw-w64)
-  maintainers:
-    - patlefort@aur
+  summary: Open-source formatting library for C++
   licenses:
     - MIT
 - repo: aur
@@ -547,21 +521,6 @@
     - hipersayan_x@aur
   licenses:
     - MIT
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: fmtlib
-  binnames:
-    - libfmt-dev
-    - libfmt-doc
-    - libfmt10
-  visiblename: fmtlib
-  version: 10.1.1
-  origversion: 10.1.1+ds1-4
-  status: outdated
-  maintainers:
-    - zhsj@debian.org
-  categories:
-    - misc
 - repo: aur
   srcname: android-armv7a-eabi-fmt
   binname: android-armv7a-eabi-fmt
@@ -608,6 +567,42 @@
   summary: Open-source formatting library for C++ (Android x86)
   maintainers:
     - hipersayan_x@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: fmt-git
+  binname: fmt-git
+  visiblename: fmt-git
+  version: 12.1.0.r109.g88c5a91
+  origversion: 12.1.0.r109.g88c5a91-1
+  status: rolling
+  summary: Open-source formatting library for C++
+  maintainers:
+    - abouvier@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: fmt10
+  binname: fmt10
+  visiblename: fmt10
+  version: 10.2.1
+  origversion: 10.2.1-1
+  status: legacy
+  summary: Open-source formatting library for C++
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - MIT
+- repo: aur
+  srcname: mingw-w64-fmt
+  binname: mingw-w64-fmt
+  visiblename: mingw-w64-fmt
+  version: 12.2.1
+  origversion: 12.2.1-1
+  status: newest
+  summary: Open-source formatting library for C++ (mingw-w64)
+  maintainers:
+    - patlefort@aur
   licenses:
     - MIT
 - repo: artix
@@ -719,6 +714,18 @@
   srcname: fmt
   visiblename: fmt
   version: 11.1.4
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: fmt
+  visiblename: fmt
+  version: 11.1.3
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: fmt
+  visiblename: fmt
+  version: 11.1.1
   origversion: null
   status: legacy
 - repo: conancenter
@@ -861,17 +868,17 @@
     - zhsj@debian.org
   categories:
     - misc
-- repo: debian_14
-  subrepo: forky/main
+- repo: debian_13
+  subrepo: trixie/main
   srcname: fmtlib
   binnames:
     - libfmt-dev
     - libfmt-doc
-    - libfmt11
+    - libfmt10
   visiblename: fmtlib
-  version: 11.1.1
-  origversion: 11.1.1+ds1-2
-  status: legacy
+  version: 10.1.1
+  origversion: 10.1.1+ds1-4
+  status: outdated
   maintainers:
     - zhsj@debian.org
   categories:
@@ -906,6 +913,17 @@
     - zhsj@debian.org
   categories:
     - misc
+- repo: nix_stable_24_05
+  srcname: fmt_8
+  visiblename: fmt
+  version: 8.1.1
+  origversion: null
+  status: legacy
+  summary: Small, safe and fast formatting library
+  maintainers:
+    - qqlq@nullptr.club
+  licenses:
+    - MIT
 - repo: debian_unstable
   subrepo: sid/main
   srcname: fmtlib
@@ -1197,17 +1215,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: fmt
-  binname: fmt
-  visiblename: fmt
-  version: 12.2.0
-  origversion: 12.2.0-1
-  status: outdated
-  summary: Open-source formatting library for C++
-  licenses:
-    - MIT
 - repo: fedora_rawhide
   subrepo: development
   srcname: fmt
@@ -1262,6 +1269,15 @@
     - MIT
   categories:
     - dev-libs
+- repo: pclinuxos
+  srcname: fmt
+  visiblename: fmt
+  version: 11.2.0
+  origversion: 11.2.0-1pclos2025
+  status: outdated
+  summary: Small, safe and fast formatting library
+  categories:
+    - System/Libraries
 - repo: gentoo
   srcname: dev-libs/libfmt
   visiblename: dev-libs/libfmt
@@ -1318,15 +1334,7 @@
   srcname: fmt
   binname: fmt
   visiblename: fmt
-  version: 10.2.1
-  origversion: null
-  status: legacy
-  summary: Small and fast C++ formatting library
-- repo: gnuguix
-  srcname: fmt
-  binname: fmt
-  visiblename: fmt
-  version: 11.2.0
+  version: 9.1.0
   origversion: null
   status: legacy
   summary: Small and fast C++ formatting library
@@ -1350,7 +1358,15 @@
   srcname: fmt
   binname: fmt
   visiblename: fmt
-  version: 9.1.0
+  version: 10.2.1
+  origversion: null
+  status: legacy
+  summary: Small and fast C++ formatting library
+- repo: gnuguix
+  srcname: fmt
+  binname: fmt
+  visiblename: fmt
+  version: 11.2.0
   origversion: null
   status: legacy
   summary: Small and fast C++ formatting library
@@ -1486,17 +1502,6 @@
     - MIT
   categories:
     - dev-libs
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: fmt
-  binname: fmt-docs
-  visiblename: fmt-docs
-  version: 12.2.0
-  origversion: 12.2.0-1
-  status: outdated
-  summary: Open-source formatting library for C++ (documentation)
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: dev-libs/libfmt
   visiblename: dev-libs/libfmt
@@ -1614,6 +1619,17 @@
     - MIT
   categories:
     - dev-libs
+- repo: nix_stable_25_11
+  srcname: fmt
+  visiblename: fmt
+  version: 12.1.0
+  origversion: null
+  status: outdated
+  summary: Small, safe and fast formatting library
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: macports
   srcname: devel/libfmt10
   binname: libfmt10
@@ -1702,17 +1718,6 @@
     - MIT
   categories:
     - devel
-- repo: nix_stable_24_05
-  srcname: fmt_8
-  visiblename: fmt
-  version: 8.1.1
-  origversion: null
-  status: legacy
-  summary: Small, safe and fast formatting library
-  maintainers:
-    - qqlq@nullptr.club
-  licenses:
-    - MIT
 - repo: mageia_10
   subrepo: core/release
   srcname: fmt
@@ -1795,6 +1800,17 @@
   summary: Open-source formatting library for C++ (documentation)
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: fmt
+  binname: fmt-docs
+  visiblename: fmt-docs
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++ (documentation)
+  licenses:
+    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-fmt
   binname: mingw-w64-clang-x86_64-fmt
@@ -1861,17 +1877,6 @@
     - stevep@mxlinux.org
   categories:
     - devel
-- repo: nix_stable_24_05
-  srcname: fmt
-  visiblename: fmt
-  version: 10.2.1
-  origversion: null
-  status: outdated
-  summary: Small, safe and fast formatting library
-  maintainers:
-    - qqlq@nullptr.club
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: fmt_9
   visiblename: fmt
@@ -1961,17 +1966,6 @@
   licenses:
     - MIT
 - repo: nix_stable_25_11
-  srcname: fmt
-  visiblename: fmt
-  version: 12.1.0
-  origversion: null
-  status: outdated
-  summary: Small, safe and fast formatting library
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
   srcname: fmt_10
   visiblename: fmt
   version: 10.2.1
@@ -2021,17 +2015,6 @@
   version: 12.1.0
   origversion: null
   status: outdated
-  summary: Small, safe and fast formatting library
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: fmt_10
-  visiblename: fmt
-  version: 10.2.1
-  origversion: null
-  status: legacy
   summary: Small, safe and fast formatting library
   maintainers:
     - fallback-mnt-nix@repology
@@ -2128,9 +2111,9 @@
 - repo: nix_unstable
   srcname: fmt
   visiblename: fmt
-  version: 12.2.0
+  version: 12.2.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Small, safe and fast formatting library
   maintainers:
     - fallback-mnt-nix@repology
@@ -2139,29 +2122,34 @@
 - repo: nix_unstable
   srcname: fmt_12
   visiblename: fmt
-  version: 12.2.0
+  version: 12.2.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Small, safe and fast formatting library
   maintainers:
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: openkylin_3_0
-  subrepo: huanghe-proposed/main
-  srcname: fmtlib
-  binnames:
-    - libfmt-dev
-    - libfmt-doc
-    - libfmt10
-  visiblename: fmtlib
-  version: 10.1.1
-  origversion: 10.1.1+ds1-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
+- repo: pclinuxos
+  srcname: fmt
+  visiblename: fmt
+  version: 8.1.1
+  origversion: 8.1.1-1pclos2023
+  status: legacy
+  summary: Small, safe and fast formatting library
   categories:
-    - devel
+    - System/Libraries
+- repo: nix_unstable
+  srcname: fmt_10
+  visiblename: fmt
+  version: 10.2.1
+  origversion: null
+  status: legacy
+  summary: Small, safe and fast formatting library
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: fmt_11
   visiblename: fmt
@@ -2260,6 +2248,21 @@
     - MIT
   categories:
     - Unspecified
+- repo: raspbian_stable
+  subrepo: main
+  srcname: fmtlib
+  binnames:
+    - libfmt-dev
+    - libfmt-doc
+    - libfmt10
+  visiblename: fmtlib
+  version: 10.1.1
+  origversion: 10.1.1+ds1-4
+  status: outdated
+  maintainers:
+    - zhsj@debian.org
+  categories:
+    - misc
 - repo: openeuler_24_09
   srcname: fmt
   binnames:
@@ -2350,6 +2353,36 @@
   visiblename: fmtlib
   version: 9.1.0
   origversion: 9.1.0+ds1-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - devel
+- repo: openkylin_3_0
+  subrepo: huanghe/main
+  srcname: fmtlib
+  binnames:
+    - libfmt-dev
+    - libfmt-doc
+    - libfmt10
+  visiblename: fmtlib
+  version: 10.1.1
+  origversion: 10.1.1+ds1-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - devel
+- repo: openkylin_3_0
+  subrepo: huanghe-proposed/main
+  srcname: fmtlib
+  binnames:
+    - libfmt-dev
+    - libfmt-doc
+    - libfmt10
+  visiblename: fmtlib
+  version: 10.1.1
+  origversion: 10.1.1+ds1-ok1
   status: outdated
   maintainers:
     - packaging@lists.openkylin.top
@@ -2566,7 +2599,7 @@
     - fmt10-debugsource
   visiblename: fmt10
   version: 10.2.1
-  origversion: 10.2.1-2
+  origversion: 10.2.1-3
   status: legacy
   summary: Old version of the small, safe and fast formatting library
   maintainers:
@@ -2575,25 +2608,6 @@
     - BSD
   categories:
     - Development/C++
-- repo: rosa_13
-  subrepo: main/release
-  srcname: fmt
-  binnames:
-    - lib64fmt11
-    - lib64fmt-devel
-    - fmt-debuginfo
-    - fmt-debugsource
-  visiblename: fmt
-  version: 11.2.0
-  origversion: 11.2.0-1
-  status: outdated
-  summary: Small, safe and fast formatting library
-  maintainers:
-    - survolog@yandex.ru
-  licenses:
-    - BSD
-  categories:
-    - System/Libraries
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: fmt11
@@ -2617,11 +2631,9 @@
   srcname: fmt8
   binnames:
     - lib64fmt8_8
-    - fmt8-debuginfo
-    - fmt8-debugsource
   visiblename: fmt8
   version: 8.1.1
-  origversion: 8.1.1-1
+  origversion: 8.1.1-2
   status: legacy
   summary: Small, safe and fast formatting library
   maintainers:
@@ -2664,7 +2676,7 @@
     - fmt-10-devel
   visiblename: fmt-10
   version: 10.2.1
-  origversion: 10.2.1-1.8
+  origversion: 10.2.1-1.9
   status: legacy
   summary: A formatting library for C++
   licenses:
@@ -2680,9 +2692,9 @@
     - libfmt12
     - fmt-devel
   visiblename: fmt
-  version: 12.1.0
-  origversion: 12.1.0-1.5
-  status: outdated
+  version: 12.2.1
+  origversion: 12.2.1-1.1
+  status: newest
   summary: A formatting library for C++
   licenses:
     - MIT
@@ -2698,7 +2710,7 @@
     - fmt-9-devel
   visiblename: fmt-9
   version: 9.1.0
-  origversion: 9.1.0-1.9
+  origversion: 9.1.0-1.10
   status: legacy
   summary: A formatting library for C++
   licenses:
@@ -2819,35 +2831,6 @@
     - zhsj@debian.org
   categories:
     - misc
-- repo: pclinuxos
-  srcname: fmt
-  visiblename: fmt
-  version: 11.2.0
-  origversion: 11.2.0-1pclos2025
-  status: outdated
-  summary: Small, safe and fast formatting library
-  categories:
-    - System/Libraries
-- repo: pclinuxos
-  srcname: fmt
-  visiblename: fmt
-  version: 8.1.1
-  origversion: 8.1.1-1pclos2023
-  status: legacy
-  summary: Small, safe and fast formatting library
-  categories:
-    - System/Libraries
-- repo: stalix
-  srcname: lib/fmt/12
-  binname: lib/fmt/12
-  visiblename: lib/fmt/12
-  version: 12.2.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
 - repo: pisi_main
   subrepo: main
   srcname: programming/library/fmt
@@ -2957,36 +2940,6 @@
     - zhsj@debian.org
   categories:
     - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: fmtlib
-  binnames:
-    - libfmt-dev
-    - libfmt-doc
-    - libfmt10
-  visiblename: fmtlib
-  version: 10.1.1
-  origversion: 10.1.1+ds1-4
-  status: outdated
-  maintainers:
-    - zhsj@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: fmtlib
-  binnames:
-    - libfmt-dev
-    - libfmt-doc
-    - libfmt12
-  visiblename: fmtlib
-  version: 12.2.1
-  origversion: 12.2.1+ds1-1
-  status: newest
-  maintainers:
-    - zhsj@debian.org
-  categories:
-    - misc
 - repo: ravenports
   srcname: fmt
   binname: fmt
@@ -2999,23 +2952,6 @@
     - fallback-mnt-ravenports@repology
   categories:
     - devel
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: fmt8
-  binnames:
-    - lib64fmt8
-    - lib64fmt8-devel
-  visiblename: fmt8
-  version: 8.1.1
-  origversion: 8.1.1-1
-  status: legacy
-  summary: Small, safe and fast formatting library
-  maintainers:
-    - a.proklov@rosalinux.ru
-  licenses:
-    - BSD
-  categories:
-    - System/Libraries
 - repo: rosa_2019_1
   subrepo: main/release
   srcname: fmt
@@ -3048,6 +2984,42 @@
   summary: Small, safe and fast formatting library
   maintainers:
     - a.proklov@rosa.ru
+  licenses:
+    - BSD
+  categories:
+    - System/Libraries
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: fmt8
+  binnames:
+    - lib64fmt8
+    - lib64fmt8-devel
+  visiblename: fmt8
+  version: 8.1.1
+  origversion: 8.1.1-1
+  status: legacy
+  summary: Small, safe and fast formatting library
+  maintainers:
+    - a.proklov@rosalinux.ru
+  licenses:
+    - BSD
+  categories:
+    - System/Libraries
+- repo: rosa_13
+  subrepo: main/release
+  srcname: fmt
+  binnames:
+    - lib64fmt11
+    - lib64fmt-devel
+    - fmt-debuginfo
+    - fmt-debugsource
+  visiblename: fmt
+  version: 11.2.0
+  origversion: 11.2.0-1
+  status: outdated
+  summary: Small, safe and fast formatting library
+  maintainers:
+    - survolog@yandex.ru
   licenses:
     - BSD
   categories:
@@ -3129,6 +3101,34 @@
   status: newest
   maintainers:
     - volkerdi@slackware.com
+- repo: slitaz_x86_64
+  srcname: fmt
+  binname: fmt
+  visiblename: fmt
+  version: 12.2.1
+  origversion: null
+  status: newest
+  summary: Formatting library for C++, an alternative to stdio and iostreams.
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - development
+- repo: slitaz_x86_64
+  srcname: fmt
+  binname: fmt-dev
+  visiblename: fmt-dev
+  version: 12.2.1
+  origversion: null
+  status: newest
+  summary: Formatting library for C++, an alternative to stdio and iostreams. (development files)
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - development
 - repo: solus
   srcname: fmt
   binname: fmt
@@ -3184,13 +3184,24 @@
 - repo: spack
   srcname: fmt
   visiblename: fmt
-  version: 12.2.0
+  version: 12.2.1
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - msimberg@spack
   licenses:
     - MIT
+- repo: stalix
+  srcname: lib/fmt/12
+  binname: lib/fmt/12
+  visiblename: lib/fmt/12
+  version: 12.2.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
 - repo: stalix_dev
   srcname: lib/fmt/12
   binname: lib/fmt/12
@@ -3345,21 +3356,6 @@
   binnames:
     - libfmt-dev
     - libfmt-doc
-    - libfmt11
-  visiblename: fmtlib
-  version: 11.1.1
-  origversion: 11.1.1+ds1-2
-  status: outdated
-  maintainers:
-    - zhsj@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: fmtlib
-  binnames:
-    - libfmt-dev
-    - libfmt-doc
     - libfmt12
   visiblename: fmtlib
   version: 12.2.1
@@ -3369,6 +3365,126 @@
     - zhsj@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: mingw-w64-fmt
+  binname: mingw-w64-fmt
+  visiblename: mingw-w64-fmt
+  version: 12.2.1
+  origversion: 12.2.1-1
+  status: newest
+  summary: Open-source formatting library for C++ (mingw-w64)
+  maintainers:
+    - patlefort@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: fmt-git
+  binname: fmt-git
+  visiblename: fmt-git
+  version: 12.1.0.r109.g88c5a91
+  origversion: 12.1.0.r109.g88c5a91-1
+  status: rolling
+  summary: Open-source formatting library for C++
+  maintainers:
+    - abouvier@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: fmt10
+  binname: fmt10
+  visiblename: fmt10
+  version: 10.2.1
+  origversion: 10.2.1-1
+  status: legacy
+  summary: Open-source formatting library for C++
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: fmt11
+  binname: fmt11
+  visiblename: fmt11
+  version: 11.2.0
+  origversion: 11.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++ (major version 11)
+  maintainers:
+    - lcuy@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: fmt9
+  binname: fmt9
+  visiblename: fmt9
+  version: 9.1.0
+  origversion: 9.1.0-6
+  status: legacy
+  summary: Open-source formatting library for C++
+  maintainers:
+    - abouvier@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: android-aarch64-fmt
+  binname: android-aarch64-fmt
+  visiblename: android-aarch64-fmt
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++ (Android aarch64)
+  maintainers:
+    - hipersayan_x@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: android-armv7a-eabi-fmt
+  binname: android-armv7a-eabi-fmt
+  visiblename: android-armv7a-eabi-fmt
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++ (Android armv7a-eabi)
+  maintainers:
+    - hipersayan_x@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: android-riscv64-fmt
+  binname: android-riscv64-fmt
+  visiblename: android-riscv64-fmt
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++ (Android riscv64)
+  maintainers:
+    - hipersayan_x@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: android-x86-64-fmt
+  binname: android-x86-64-fmt
+  visiblename: android-x86-64-fmt
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++ (Android x86-64)
+  maintainers:
+    - hipersayan_x@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: android-x86-fmt
+  binname: android-x86-fmt
+  visiblename: android-x86-fmt
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  summary: Open-source formatting library for C++ (Android x86)
+  maintainers:
+    - hipersayan_x@aur
+  licenses:
+    - MIT
 - repo: vcpkg
   srcname: fmt
   visiblename: fmt
@@ -3409,7 +3525,7 @@
   version: 12.2.1
   origversion: 12.2.1-1
   status: newest
-  summary: An open-source formatting library
+  summary: Open-source formatting library for C++
   maintainers:
     - wonkru-dev@proton.me
 - repo: xrepo
@@ -3668,21 +3784,6 @@
   summary: Modern formatting library
   categories:
     - Libs
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: cppformat
-  binnames:
-    - libfmt3-dev
-    - libfmt3-doc
-  visiblename: cppformat
-  version: 3.0.1
-  origversion: 3.0.1+ds-1
-  status: legacy
-  maintainers:
-    - jackyf@debian.org
-  categories:
-    - misc
-  vulnerable: true
 - repo: raspbian_stable
   subrepo: main
   srcname: cppformat
@@ -3699,6 +3800,21 @@
     - misc
   vulnerable: true
 - repo: raspbian_testing
+  subrepo: main
+  srcname: cppformat
+  binnames:
+    - libfmt3-dev
+    - libfmt3-doc
+  visiblename: cppformat
+  version: 3.0.1
+  origversion: 3.0.1+ds-1
+  status: legacy
+  maintainers:
+    - jackyf@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_oldstable
   subrepo: main
   srcname: cppformat
   binnames:
