@@ -30,8 +30,8 @@ x install fmt
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Branch-Protection** (1/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
@@ -48,22 +48,22 @@ x install fmt
 
 ## 流行度
 
-- **Star**: 26,032 · **Fork**: 3,143 · **开放 issue**: 3,051 · **贡献者**: 622
+- **Star**: 26,032 · **Fork**: 3,144 · **开放 issue**: 3,052 · **贡献者**: 622
 
 ## 累计统计
 
-- **发布数**: 59 · **已合并 PR**: 1415 · **开放 PR**: 7 · **已关闭 issue**: 3049 · **开放 issue**: 2 · **提交数**: 8186
+- **发布数**: 59 · **已合并 PR**: 1415 · **开放 PR**: 10 · **已关闭 issue**: 3049 · **开放 issue**: 3 · **提交数**: 8186
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 20 | 6 | 9 | 0 | 81 |
-| last60d | 2026-10-26 | 1 | 38 | 6 | 20 | 0 | 134 |
-| 90d | 2026-09-26 | 1 | 61 | 7 | 28 | 0 | 167 |
-| last180d | 2026-06-28 | 1 | 110 | 7 | 61 | 0 | 270 |
-| 360d | 2025-12-30 | 2 | 171 | 7 | 140 | 1 | 455 |
-| last720d | 2025-01-04 | 8 | 273 | 7 | 333 | 2 | 816 |
+| 30d | 2026-11-26 | 0 | 20 | 9 | 8 | 1 | 81 |
+| last60d | 2026-10-27 | 1 | 37 | 9 | 20 | 1 | 134 |
+| 90d | 2026-09-27 | 1 | 61 | 10 | 28 | 1 | 167 |
+| last180d | 2026-06-29 | 1 | 110 | 10 | 61 | 1 | 270 |
+| 360d | 2025-12-31 | 2 | 171 | 10 | 140 | 2 | 455 |
+| last720d | 2025-01-05 | 8 | 273 | 10 | 332 | 3 | 815 |
 
 ## Release 资产
 
@@ -71,6 +71,25 @@ x install fmt
 |------|-----:|----------|
 | [fmt-12.2.1.intoto.jsonl](https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.intoto.jsonl) | 19.7 KiB | `other` |
 | [fmt-12.2.1.zip](https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.zip) | 1.4 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/fmt) 上共有 **317** 个发行版报告此项目。**66** 个 ✅ 已是最新上游版本，**121** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `10.1.1` | 🪦 legacy |
+| Debian 14 | `12.2.1` | ✅ latest |
+| Debian 13 | `10.1.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `10.1.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `9.1.0` | ⚠️ outdated |
+| Arch | `12.2.1` | ✅ latest |
+| Homebrew | `12.2.1` | ✅ latest |
+| Fedora rawhide | `12.1.0` | ⚠️ outdated |
+| Nix unstable | `12.2.1` | ✅ latest |
+| Void | `12.2.1` | ✅ latest |
+| Alpine edge | `12.2.1` | ✅ latest |
+| openSUSE Tumbleweed | `10.2.1` | 🪦 legacy |
 
 ## 改进这些数据
 
@@ -81,4 +100,4 @@ fmt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:40:50Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:23:35Z._

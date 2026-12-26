@@ -30,8 +30,8 @@ Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Branch-Protection** (1/10) — branch protection is not maximal on development and all release branches
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,032 · **Forks**: 3,143 · **Open issues**: 3,051 · **Contributors**: 622
+- **Stars**: 26,032 · **Forks**: 3,144 · **Open issues**: 3,052 · **Contributors**: 622
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 1415 · **Open PRs**: 7 · **Closed issues**: 3049 · **Open issues**: 2 · **Commits**: 8186
+- **Releases**: 59 · **Merged PRs**: 1415 · **Open PRs**: 10 · **Closed issues**: 3049 · **Open issues**: 3 · **Commits**: 8186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 20 | 6 | 9 | 0 | 81 |
-| last60d | 2026-10-26 | 1 | 38 | 6 | 20 | 0 | 134 |
-| 90d | 2026-09-26 | 1 | 61 | 7 | 28 | 0 | 167 |
-| last180d | 2026-06-28 | 1 | 110 | 7 | 61 | 0 | 270 |
-| 360d | 2025-12-30 | 2 | 171 | 7 | 140 | 1 | 455 |
-| last720d | 2025-01-04 | 8 | 273 | 7 | 333 | 2 | 816 |
+| 30d | 2026-11-26 | 0 | 20 | 9 | 8 | 1 | 81 |
+| last60d | 2026-10-27 | 1 | 37 | 9 | 20 | 1 | 134 |
+| 90d | 2026-09-27 | 1 | 61 | 10 | 28 | 1 | 167 |
+| last180d | 2026-06-29 | 1 | 110 | 10 | 61 | 1 | 270 |
+| 360d | 2025-12-31 | 2 | 171 | 10 | 140 | 2 | 455 |
+| last720d | 2025-01-05 | 8 | 273 | 10 | 332 | 3 | 815 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [fmt-12.2.1.intoto.jsonl](https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.intoto.jsonl) | 19.7 KiB | `other` |
 | [fmt-12.2.1.zip](https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.zip) | 1.4 MiB | `other` |
+
+## Distribution status
+
+Reported by **317** distros on [repology.org](https://repology.org/project/fmt). **66** are ✅ on the latest upstream release, **121** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `10.1.1` | 🪦 legacy |
+| Debian 14 | `12.2.1` | ✅ latest |
+| Debian 13 | `10.1.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `10.1.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `9.1.0` | ⚠️ outdated |
+| Arch | `12.2.1` | ✅ latest |
+| Homebrew | `12.2.1` | ✅ latest |
+| Fedora rawhide | `12.1.0` | ⚠️ outdated |
+| Nix unstable | `12.2.1` | ✅ latest |
+| Void | `12.2.1` | ✅ latest |
+| Alpine edge | `12.2.1` | ✅ latest |
+| openSUSE Tumbleweed | `10.2.1` | 🪦 legacy |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for fmt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:40:49Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:23:34Z._
