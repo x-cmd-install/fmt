@@ -30,7 +30,7 @@ x install fmt
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Branch-Protection** (1/10) — branch protection is not maximal on development and all release branches
 
@@ -48,22 +48,22 @@ x install fmt
 
 ## 流行度
 
-- **Star**: 26,037 · **Fork**: 3,149 · **开放 issue**: 3,052 · **贡献者**: 623
+- **Star**: 26,041 · **Fork**: 3,149 · **开放 issue**: 3,052 · **贡献者**: 623
 
 ## 累计统计
 
-- **发布数**: 59 · **已合并 PR**: 1417 · **开放 PR**: 12 · **已关闭 issue**: 3050 · **开放 issue**: 2 · **提交数**: 8193
+- **发布数**: 59 · **已合并 PR**: 1417 · **开放 PR**: 12 · **已关闭 issue**: 3050 · **开放 issue**: 2 · **提交数**: 8194
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 22 | 12 | 9 | 0 | 72 |
-| last60d | 2026-10-29 | 1 | 37 | 12 | 21 | 0 | 134 |
-| 90d | 2026-09-29 | 1 | 61 | 12 | 29 | 0 | 166 |
-| last180d | 2026-07-01 | 1 | 111 | 12 | 61 | 0 | 273 |
-| 360d | 2026-01-02 | 2 | 170 | 12 | 140 | 1 | 456 |
-| last720d | 2025-01-07 | 8 | 275 | 12 | 331 | 2 | 819 |
+| 30d | 2026-11-29 | 0 | 22 | 12 | 8 | 0 | 73 |
+| last60d | 2026-10-30 | 1 | 36 | 12 | 20 | 0 | 135 |
+| 90d | 2026-09-30 | 1 | 60 | 12 | 28 | 0 | 167 |
+| last180d | 2026-07-02 | 1 | 111 | 12 | 61 | 0 | 274 |
+| 360d | 2026-01-03 | 2 | 170 | 12 | 139 | 1 | 457 |
+| last720d | 2025-01-08 | 8 | 274 | 12 | 326 | 2 | 820 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ fmt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:09:15Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:32:26Z._
